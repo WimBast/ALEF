@@ -112,6 +112,7 @@
       <concept id="7760345304267117455" name="testspraak.structure.IAbstractTest" flags="ngI" index="10x1HZ">
         <child id="6527873696160724992" name="situatie" index="4Ohaa" />
         <child id="6527873696160725067" name="resultaat" index="4Ohb1" />
+        <child id="2968276045130678770" name="resultaatFeiten" index="8oqU$" />
         <child id="2968276045130666471" name="situatieFeiten" index="8ovUL" />
       </concept>
       <concept id="6363260678693757779" name="testspraak.structure.UitvoerVoorspelling" flags="ng" index="3mzBic">
@@ -831,7 +832,7 @@
         <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
         <node concept="8oq99" id="5H7hYgCgyFG" role="8opYO">
           <node concept="4PMub" id="5H7hYgCgyFH" role="8qBZ1">
-            <ref role="4PMuN" node="139sEQEKpvE" resolve="Dochter1" />
+            <ref role="4PMuN" node="139sEQEKpvk" resolve="Zoon1" />
           </node>
           <node concept="4PMub" id="5H7hYgCgyFI" role="3hvmf2">
             <ref role="4PMuN" node="139sEQEKpuR" resolve="Moeder1" />
@@ -856,7 +857,7 @@
         </node>
         <node concept="8oq99" id="5H7hYgCgzQB" role="8opYO">
           <node concept="4PMub" id="5H7hYgCgzQC" role="8qBZ1">
-            <ref role="4PMuN" node="139sEQEKpvk" resolve="Zoon1" />
+            <ref role="4PMuN" node="139sEQEKpvE" resolve="Dochter1" />
           </node>
           <node concept="4PMub" id="5H7hYgCgzQD" role="3hvmf2">
             <ref role="4PMuN" node="139sEQEKpuR" resolve="Moeder1" />
@@ -953,64 +954,6 @@
             </node>
           </node>
         </node>
-        <node concept="3_ceKt" id="139sEQEKpv1" role="4OhPJ">
-          <ref role="3_ceKs" node="jLMINubk2$" resolve="kind" />
-          <node concept="iJZ9l" id="139sEQEKpv2" role="3_ceKu">
-            <node concept="3eh0X$" id="139sEQEKpv3" role="3eh0KJ">
-              <node concept="4PMua" id="139sEQEKpv4" role="3eh0Lf" />
-              <node concept="2ljiaL" id="139sEQEKpv5" role="3haOjf">
-                <property role="2ljiaM" value="15" />
-                <property role="2ljiaN" value="1" />
-                <property role="2ljiaO" value="2020" />
-              </node>
-            </node>
-            <node concept="3eh0X$" id="139sEQEKpv6" role="3eh0KJ">
-              <node concept="4PMua" id="139sEQEKpv7" role="3eh0Lf">
-                <node concept="4PMub" id="139sEQEKpv8" role="4PMue">
-                  <ref role="4PMuN" node="139sEQEKpvk" resolve="Zoon1" />
-                </node>
-              </node>
-              <node concept="2ljiaL" id="139sEQEKpv9" role="3haOjb">
-                <property role="2ljiaM" value="15" />
-                <property role="2ljiaN" value="1" />
-                <property role="2ljiaO" value="2020" />
-              </node>
-              <node concept="2ljiaL" id="139sEQEKpva" role="3haOjf">
-                <property role="2ljiaM" value="15" />
-                <property role="2ljiaN" value="5" />
-                <property role="2ljiaO" value="2023" />
-              </node>
-            </node>
-            <node concept="3eh0X$" id="139sEQEKpvb" role="3eh0KJ">
-              <node concept="2ljiaL" id="139sEQEKpvc" role="3haOjb">
-                <property role="2ljiaM" value="15" />
-                <property role="2ljiaN" value="5" />
-                <property role="2ljiaO" value="2023" />
-              </node>
-              <node concept="4PMua" id="139sEQEKpve" role="3eh0Lf">
-                <node concept="4PMub" id="139sEQEKpvf" role="4PMue">
-                  <ref role="4PMuN" node="139sEQEKpvk" resolve="Zoon1" />
-                </node>
-                <node concept="4PMub" id="139sEQEKpvg" role="4PMue">
-                  <ref role="4PMuN" node="139sEQEKpvE" resolve="Dochter1" />
-                </node>
-              </node>
-              <node concept="2ljiaL" id="6oLaCfUv4rS" role="3haOjf">
-                <property role="2ljiaM" value="18" />
-                <property role="2ljiaN" value="10" />
-                <property role="2ljiaO" value="2038" />
-              </node>
-            </node>
-            <node concept="3eh0X$" id="6oLaCfUv5cB" role="3eh0KJ">
-              <node concept="4PMua" id="6oLaCfUv5BI" role="3eh0Lf" />
-              <node concept="2ljiaL" id="6oLaCfUv5cD" role="3haOjb">
-                <property role="2ljiaM" value="18" />
-                <property role="2ljiaN" value="10" />
-                <property role="2ljiaO" value="2038" />
-              </node>
-            </node>
-          </node>
-        </node>
       </node>
       <node concept="4OhPC" id="139sEQEKpvk" role="4Ohaa">
         <property role="TrG5h" value="Zoon1" />
@@ -1019,10 +962,6 @@
       <node concept="4OhPC" id="139sEQEKpvE" role="4Ohaa">
         <property role="TrG5h" value="Dochter1" />
         <ref role="4OhPH" node="jLMINubk2h" resolve="kind" />
-        <node concept="3_ceKt" id="5H7hYgCg_xg" role="4OhPJ">
-          <ref role="3_ceKs" node="jLMINubk2_" resolve="ouder" />
-          <node concept="4PMua" id="5H7hYgCg_Fy" role="3_ceKu" />
-        </node>
       </node>
       <node concept="4Oh8J" id="139sEQEKpw0" role="4Ohb1">
         <ref role="4Oh8G" node="jLMINubk2h" resolve="kind" />
@@ -1111,6 +1050,75 @@
                 <property role="2ljiaO" value="2025" />
               </node>
               <node concept="2ljiaL" id="5VjmYCGhfcn" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="tHb3xjfDDU" role="8oqU$">
+        <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
+        <node concept="8oq99" id="tHb3xjfDDV" role="8opYO">
+          <node concept="4PMub" id="tHb3xjfDDW" role="8qBZ1">
+            <ref role="4PMuN" node="139sEQEKpwa" resolve="Zoon1" />
+          </node>
+          <node concept="4PMub" id="tHb3xjfDDX" role="3hvmf2">
+            <ref role="4PMuN" node="139sEQEKpuR" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="tHb3xjfDDY" role="8hCTb">
+            <node concept="3eh0X$" id="tHb3xjfDDZ" role="3eh0KJ">
+              <node concept="2Jx4MH" id="tHb3xjfDE0" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="tHb3xjfDE1" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="tHb3xjfDE2" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8oq99" id="tHb3xjfDE3" role="8opYO">
+          <node concept="4PMub" id="tHb3xjfDE4" role="8qBZ1">
+            <ref role="4PMuN" node="139sEQEKpw0" resolve="Dochter1" />
+          </node>
+          <node concept="4PMub" id="tHb3xjfDE5" role="3hvmf2">
+            <ref role="4PMuN" node="139sEQEKpuR" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="tHb3xjfDE6" role="8hCTb">
+            <node concept="3eh0X$" id="tHb3xjfDEb" role="3eh0KJ">
+              <node concept="2Jx4MH" id="tHb3xjfDEc" role="3eh0Lf" />
+              <node concept="2ljiaL" id="tHb3xjfDEf" role="3haOjf">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="tHb3xjfDE7" role="3eh0KJ">
+              <node concept="2Jx4MH" id="tHb3xjfDE8" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="tHb3xjfDE9" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="tHb3xjfDEa" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="tHb3xjfDEg" role="3eh0KJ">
+              <node concept="2Jx4MH" id="tHb3xjfDEh" role="3eh0Lf" />
+              <node concept="2ljiaL" id="tHb3xjfDEk" role="3haOjb">
                 <property role="2ljiaM" value="18" />
                 <property role="2ljiaN" value="10" />
                 <property role="2ljiaO" value="2038" />

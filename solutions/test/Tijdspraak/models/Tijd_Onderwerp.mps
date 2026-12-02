@@ -161,6 +161,7 @@
         <child id="6527873696160724965" name="eigenschappen" index="4OhPJ" />
       </concept>
       <concept id="2968276045130681631" name="testspraak.structure.Feit" flags="ng" index="8oq99">
+        <child id="6100382106380035967" name="waarde" index="8hCTb" />
         <child id="2968276045131354263" name="rola" index="8qBZ1" />
         <child id="2875613340478298330" name="rolb" index="3hvmf2" />
       </concept>
@@ -196,9 +197,6 @@
       </concept>
     </language>
     <language id="471364db-8078-4933-b2ef-88232bfa34fc" name="gegevensspraak">
-      <concept id="6527873696160320768" name="gegevensspraak.structure.ObjectListLiteral" flags="ng" index="4PMua">
-        <child id="6527873696160320772" name="objects" index="4PMue" />
-      </concept>
       <concept id="6527873696160320769" name="gegevensspraak.structure.ObjectReference" flags="ng" index="4PMub">
         <reference id="6527873696160320825" name="object" index="4PMuN" />
       </concept>
@@ -867,7 +865,7 @@
               <node concept="2ljiaL" id="7_4_jU3LU1S" role="3haOjf">
                 <property role="2ljiaM" value="1" />
                 <property role="2ljiaN" value="1" />
-                <property role="2ljiaO" value="2004" />
+                <property role="2ljiaO" value="2003" />
               </node>
             </node>
           </node>
@@ -965,6 +963,18 @@
           <node concept="4PMub" id="2MkFhHJqfwF" role="3hvmf2">
             <ref role="4PMuN" node="4n4p1iaVtZq" resolve="Urban" />
           </node>
+          <node concept="2Jx4MH" id="54MF3GyRztQ" role="8hCTb">
+            <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+        <node concept="8oq99" id="tHb3xjfDEl" role="8opYO">
+          <node concept="4PMub" id="tHb3xjfDEm" role="8qBZ1">
+            <ref role="4PMuN" node="4n4p1iaVpJR" resolve="Batavus" />
+          </node>
+          <node concept="4PMub" id="tHb3xjfDEn" role="3hvmf2">
+            <ref role="4PMuN" node="1PUrmZcuKUy" resolve="SuperSnel" />
+          </node>
+          <node concept="2Jx4MH" id="tHb3xjfDEo" role="8hCTb" />
         </node>
       </node>
       <node concept="8orI$" id="2vCeLzQ_gTY" role="8ovUL">
@@ -1020,14 +1030,6 @@
             <property role="3e6Tb2" value="1000" />
           </node>
         </node>
-        <node concept="3_ceKt" id="2vCeLzRtHT7" role="4OhPJ">
-          <ref role="3_ceKs" node="4n4p1iaX6JR" resolve="model" />
-          <node concept="4PMua" id="2vCeLzRtHY6" role="3_ceKu">
-            <node concept="4PMub" id="2vCeLzRtI7E" role="4PMue">
-              <ref role="4PMuN" node="4n4p1iaVtZq" resolve="Urban" />
-            </node>
-          </node>
-        </node>
       </node>
       <node concept="4OhPC" id="1PUrmZcuIQm" role="4Ohaa">
         <property role="TrG5h" value="Gazelle" />
@@ -1057,14 +1059,6 @@
                 <property role="2ljiaN" value="1" />
                 <property role="2ljiaO" value="2010" />
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3_ceKt" id="4n4p1iaVv6E" role="4OhPJ">
-          <ref role="3_ceKs" node="4n4p1iasQPM" resolve="fabrikant" />
-          <node concept="4PMua" id="4n4p1iaVve8" role="3_ceKu">
-            <node concept="4PMub" id="4n4p1iaVvi1" role="4PMue">
-              <ref role="4PMuN" node="4n4p1iaVpJS" resolve="Batavus" />
             </node>
           </node>
         </node>
@@ -1138,14 +1132,6 @@
                 <property role="2ljiaN" value="1" />
                 <property role="2ljiaO" value="2010" />
               </node>
-            </node>
-          </node>
-        </node>
-        <node concept="3_ceKt" id="4n4p1iaWZ44" role="4OhPJ">
-          <ref role="3_ceKs" node="4n4p1iasQPM" resolve="fabrikant" />
-          <node concept="4PMua" id="4n4p1iaWZ45" role="3_ceKu">
-            <node concept="4PMub" id="4n4p1iaWZ46" role="4PMue">
-              <ref role="4PMuN" node="4n4p1iaWZ3U" resolve="Batavus" />
             </node>
           </node>
         </node>
