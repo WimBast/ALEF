@@ -465,15 +465,6 @@
       <property role="TrG5h" value="001" />
       <node concept="8orI$" id="2$LrPoxqnAm" role="8ovUL">
         <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
-        <node concept="8oq99" id="2$LrPoxqqs2" role="8opYO">
-          <node concept="4PMub" id="2MkFhHJqdUF" role="8qBZ1">
-            <ref role="4PMuN" node="jLMINubk48" resolve="Dochter1" />
-          </node>
-          <node concept="4PMub" id="2MkFhHJqehq" role="3hvmf2">
-            <ref role="4PMuN" node="jLMINubk45" resolve="Moeder1" />
-          </node>
-          <node concept="2Jx4MH" id="5iCUjhDK6B0" role="8hCTb" />
-        </node>
       </node>
       <node concept="4Oh8J" id="jLMINubk44" role="4Ohb1">
         <ref role="4Oh8G" node="jLMINubk2f" resolve="ouder" />

@@ -13199,6 +13199,57 @@
         </node>
       </node>
     </node>
+    <node concept="13i0hz" id="CA8ZFFhL89" role="13h7CS">
+      <property role="TrG5h" value="geslotenWereld" />
+      <property role="13i0it" value="true" />
+      <node concept="3Tm1VV" id="CA8ZFFhL86" role="1B3o_S" />
+      <node concept="10P_77" id="CA8ZFFhL87" role="3clF45" />
+      <node concept="3clFbS" id="CA8ZFFhL88" role="3clF47">
+        <node concept="3SKdUt" id="CA8ZFFhL83" role="3cqZAp">
+          <node concept="1PaTwC" id="CA8ZFFhL82" role="1aUNEU">
+            <node concept="3oM_SD" id="CA8ZFFhL7Q" role="1PaTwD">
+              <property role="3oM_SC" value="gesloten" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7R" role="1PaTwD">
+              <property role="3oM_SC" value="wereld:" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7S" role="1PaTwD">
+              <property role="3oM_SC" value="alles" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7T" role="1PaTwD">
+              <property role="3oM_SC" value="wat" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7U" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7V" role="1PaTwD">
+              <property role="3oM_SC" value="opgesomd" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7W" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7X" role="1PaTwD">
+              <property role="3oM_SC" value="waar," />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7Y" role="1PaTwD">
+              <property role="3oM_SC" value="de" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL7Z" role="1PaTwD">
+              <property role="3oM_SC" value="rest" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL80" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="CA8ZFFhL81" role="1PaTwD">
+              <property role="3oM_SC" value="onwaar" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="CA8ZFFhL85" role="3cqZAp">
+          <node concept="3clFbT" id="CA8ZFFhL84" role="3clFbG" />
+        </node>
+      </node>
+    </node>
   </node>
   <node concept="312cEu" id="3tmyybcelX1">
     <property role="TrG5h" value="ValueCache" />

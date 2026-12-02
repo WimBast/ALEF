@@ -161,7 +161,6 @@
         <child id="6527873696160724965" name="eigenschappen" index="4OhPJ" />
       </concept>
       <concept id="2968276045130681631" name="testspraak.structure.Feit" flags="ng" index="8oq99">
-        <child id="6100382106380035967" name="waarde" index="8hCTb" />
         <child id="2968276045131354263" name="rola" index="8qBZ1" />
         <child id="2875613340478298330" name="rolb" index="3hvmf2" />
       </concept>
@@ -266,7 +265,6 @@
       <concept id="1951710250232102541" name="gegevensspraak.structure.IKanDimensiesHebben" flags="ngI" index="3ixQ2G">
         <child id="1951710250232155848" name="dimensies" index="3ix_3D" />
       </concept>
-      <concept id="2907472902546487474" name="gegevensspraak.structure.Literal" flags="ng" index="1A0xe1" />
       <concept id="5917060184181247326" name="gegevensspraak.structure.NumeriekType" flags="ng" index="1EDDeX" />
       <concept id="5917060184181965945" name="gegevensspraak.structure.NumeriekeLiteral" flags="ng" index="1EQTEq" />
       <concept id="3257175120315973651" name="gegevensspraak.structure.AbstractNumeriekType" flags="ng" index="3GBOYg">
@@ -978,7 +976,6 @@
           <node concept="4PMub" id="2vCeLzRtRec" role="3hvmf2">
             <ref role="4PMuN" node="4n4p1iaVtZq" resolve="Urban" />
           </node>
-          <node concept="1A0xe1" id="1PUrmZcuHMh" role="8hCTb" />
         </node>
         <node concept="8oq99" id="1PUrmZcuHMj" role="8opYO">
           <node concept="4PMub" id="1PUrmZcuHMk" role="8qBZ1">
@@ -1084,7 +1081,6 @@
           <node concept="4PMub" id="2vCeLzRtrrL" role="3hvmf2">
             <ref role="4PMuN" node="4n4p1iaWZ3X" resolve="Urban" />
           </node>
-          <node concept="1A0xe1" id="1PUrmZcuNzb" role="8hCTb" />
         </node>
       </node>
       <node concept="4Oh8J" id="4n4p1iaWZ3R" role="4Ohb1">
