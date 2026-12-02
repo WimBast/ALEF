@@ -1064,6 +1064,118 @@
         </node>
       </node>
     </node>
+    <node concept="210ffa" id="36lG0jE8MOo" role="10_$IM">
+      <property role="TrG5h" value="verschillende onderwerpen in vergelijking, feiten via de andere rol" />
+      <node concept="8orI$" id="36lG0jE8MOp" role="8oqU$">
+        <ref role="8ooX9" node="4n4p1iasQPN" resolve="supermodel" />
+        <node concept="8oq99" id="36lG0jE8MOq" role="8opYO">
+          <node concept="4PMub" id="36lG0jE8MOr" role="8qBZ1">
+            <ref role="4PMuN" node="36lG0jE8MOP" resolve="Urban" />
+          </node>
+          <node concept="4PMub" id="36lG0jE8MOs" role="3hvmf2">
+            <ref role="4PMuN" node="36lG0jE8MOD" resolve="Batavus" />
+          </node>
+          <node concept="2Jx4MH" id="36lG0jE8MOt" role="8hCTb">
+            <property role="2Jx4MO" value="true" />
+          </node>
+        </node>
+        <node concept="8oq99" id="36lG0jE8MOu" role="8opYO">
+          <node concept="4PMub" id="36lG0jE8MOv" role="8qBZ1">
+            <ref role="4PMuN" node="36lG0jE8MOO" resolve="SuperSnel" />
+          </node>
+          <node concept="4PMub" id="36lG0jE8MOw" role="3hvmf2">
+            <ref role="4PMuN" node="36lG0jE8MOD" resolve="Batavus" />
+          </node>
+          <node concept="2Jx4MH" id="36lG0jE8MOx" role="8hCTb" />
+        </node>
+      </node>
+      <node concept="8orI$" id="36lG0jE8MOy" role="8ovUL">
+        <ref role="8ooX9" node="4n4p1iasQPN" resolve="supermodel" />
+        <node concept="8oq99" id="36lG0jE8MOz" role="8opYO">
+          <node concept="4PMub" id="36lG0jE8MO$" role="8qBZ1">
+            <ref role="4PMuN" node="36lG0jE8MOP" resolve="Urban" />
+          </node>
+          <node concept="4PMub" id="36lG0jE8MO_" role="3hvmf2">
+            <ref role="4PMuN" node="36lG0jE8MOK" resolve="Batavus" />
+          </node>
+        </node>
+        <node concept="8oq99" id="36lG0jE8MOA" role="8opYO">
+          <node concept="4PMub" id="36lG0jE8MOB" role="8qBZ1">
+            <ref role="4PMuN" node="36lG0jE8MOO" resolve="SuperSnel" />
+          </node>
+          <node concept="4PMub" id="36lG0jE8MOC" role="3hvmf2">
+            <ref role="4PMuN" node="36lG0jE8MON" resolve="Gazelle" />
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="36lG0jE8MOD" role="4Ohb1">
+        <ref role="4Oh8G" node="4n4p1iasQNl" resolve="Fabrikant" />
+        <ref role="3teO_M" node="36lG0jE8MOK" resolve="Batavus" />
+        <node concept="3mzBic" id="36lG0jE8MOE" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="4n4p1iatoP2" resolve="solvent" />
+          <node concept="iJZ9l" id="36lG0jE8MOF" role="3mzBi6">
+            <node concept="3eh0X$" id="36lG0jE8MOG" role="3eh0KJ">
+              <node concept="2Jx4MH" id="36lG0jE8MOH" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="36lG0jE8MOI" role="3haOjb">
+                <property role="2ljiaO" value="2000" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaM" value="1" />
+              </node>
+              <node concept="2ljiaL" id="36lG0jE8MOJ" role="3haOjf">
+                <property role="2ljiaO" value="2010" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaM" value="1" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="36lG0jE8MOK" role="4Ohaa">
+        <property role="TrG5h" value="Batavus" />
+        <ref role="4OhPH" node="4n4p1iasQNl" resolve="Fabrikant" />
+        <node concept="3_ceKt" id="36lG0jE8MOL" role="4OhPJ">
+          <ref role="3_ceKs" node="4n4p1iaVmkj" resolve="minimumprijs" />
+          <node concept="1EQTEq" id="36lG0jE8MOM" role="3_ceKu">
+            <property role="3e6Tb2" value="1000" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="36lG0jE8MON" role="4Ohaa">
+        <property role="TrG5h" value="Gazelle" />
+        <ref role="4OhPH" node="4n4p1iasQNl" resolve="Fabrikant" />
+      </node>
+      <node concept="4OhPC" id="36lG0jE8MOO" role="4Ohaa">
+        <property role="TrG5h" value="SuperSnel" />
+        <ref role="4OhPH" node="7_4_jU3L0oZ" resolve="FietsModel" />
+      </node>
+      <node concept="4OhPC" id="36lG0jE8MOP" role="4Ohaa">
+        <property role="TrG5h" value="Urban" />
+        <ref role="4OhPH" node="7_4_jU3L0oZ" resolve="FietsModel" />
+        <node concept="3_ceKt" id="36lG0jE8MOQ" role="4OhPJ">
+          <ref role="3_ceKs" node="7_4_jU3LiXt" resolve="prijs" />
+          <node concept="iJZ9l" id="36lG0jE8MOR" role="3_ceKu">
+            <node concept="3eh0X$" id="36lG0jE8MOS" role="3eh0KJ">
+              <node concept="1EQTEq" id="36lG0jE8MOT" role="3eh0Lf">
+                <property role="3e6Tb2" value="1100" />
+              </node>
+              <node concept="2ljiaL" id="36lG0jE8MOU" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2000" />
+              </node>
+              <node concept="2ljiaL" id="36lG0jE8MOV" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2010" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="210ffa" id="4n4p1iaWZ3Q" role="10_$IM">
       <property role="TrG5h" value="verschillende onderwerpen in samengesteld predicaat" />
       <node concept="8orI$" id="2vCeLzRtr4k" role="8ovUL">
