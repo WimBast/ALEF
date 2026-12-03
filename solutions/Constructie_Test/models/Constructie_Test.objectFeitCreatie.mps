@@ -676,6 +676,329 @@
       </node>
       <node concept="1nZdB4" id="40t_xnzg8vQ" role="lGtFl" />
     </node>
+    <node concept="210ffa" id="5$Y73lxc_r0" role="10_$IM">
+      <property role="TrG5h" value="005" />
+      <node concept="4Oh8J" id="5$Y73lxc_r1" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_ra" resolve="bericht" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3mzBic" id="5$Y73lxc_r2" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="5$Y73lxc_r3" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_r4" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rf" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_r5" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qyuak" resolve="aantal items" />
+          <node concept="1EQTEq" id="5$Y73lxc_r6" role="3mzBi6">
+            <property role="3e6Tb2" value="1" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_r7" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NU" resolve="item1" />
+          <node concept="4PMua" id="5$Y73lxc_r8" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_r9" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rj" resolve="ItemB" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_ra" role="4Ohaa">
+        <property role="TrG5h" value="bericht" />
+        <ref role="4OhPH" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3_ceKt" id="5$Y73lxc_rb" role="4OhPJ">
+          <ref role="3_ceKs" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="5$Y73lxc_rc" role="3_ceKu">
+            <node concept="4PMub" id="5$Y73lxc_rd" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_re" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_re" role="4Ohaa">
+        <property role="TrG5h" value="container" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_ru" role="4Ohaa">
+        <property role="TrG5h" value="andereContainer" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_rf" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_re" resolve="container" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="5$Y73lxc_rg" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="5$Y73lxc_rh" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_ri" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rj" resolve="ItemB" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_rA" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_ru" resolve="andereContainer" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="5$Y73lxc_rB" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="5$Y73lxc_rC" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_rD" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rv" resolve="ItemA" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_rv" role="4Ohb1">
+        <property role="TrG5h" value="ItemA" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="5$Y73lxc_rw" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="5$Y73lxc_rx" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_ry" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rA" resolve="andereContainer" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_rz" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="5$Y73lxc_r$" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_rj" role="4Ohb1">
+        <property role="TrG5h" value="ItemB" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="5$Y73lxc_rk" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="5$Y73lxc_rl" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_rm" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rf" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_rn" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="5$Y73lxc_ro" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_rp" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_r1" resolve="bericht" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="5$Y73lxc_rq" role="8oqU$">
+        <ref role="8ooX9" node="7tTQP8Qx6NU" resolve="item1" />
+        <node concept="8oq99" id="5$Y73lxc_rr" role="8opYO">
+          <node concept="4PMub" id="5$Y73lxc_rs" role="8qBZ1">
+            <ref role="4PMuN" node="5$Y73lxc_rj" resolve="ItemB" />
+          </node>
+          <node concept="4PMub" id="5$Y73lxc_rt" role="3hvmf2">
+            <ref role="4PMuN" node="5$Y73lxc_ra" resolve="bericht" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="5$Y73lxc_rE" role="10_$IM">
+      <property role="TrG5h" value="006" />
+      <node concept="4Oh8J" id="5$Y73lxc_rF" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_rO" resolve="bericht" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3mzBic" id="5$Y73lxc_rG" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="5$Y73lxc_rH" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_rI" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rT" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_rJ" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qyuak" resolve="aantal items" />
+          <node concept="1EQTEq" id="5$Y73lxc_rK" role="3mzBi6">
+            <property role="3e6Tb2" value="1" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_rL" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NU" resolve="item1" />
+          <node concept="4PMua" id="5$Y73lxc_rM" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_rN" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rX" resolve="ItemB" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_rO" role="4Ohaa">
+        <property role="TrG5h" value="bericht" />
+        <ref role="4OhPH" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3_ceKt" id="5$Y73lxc_rP" role="4OhPJ">
+          <ref role="3_ceKs" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="5$Y73lxc_rQ" role="3_ceKu">
+            <node concept="4PMub" id="5$Y73lxc_rR" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rS" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_rS" role="4Ohaa">
+        <property role="TrG5h" value="container" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_s8" role="4Ohaa">
+        <property role="TrG5h" value="andereContainer" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_rT" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_rS" resolve="container" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="5$Y73lxc_rU" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="5$Y73lxc_rV" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_rW" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rX" resolve="ItemB" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_sg" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_s8" resolve="andereContainer" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="5$Y73lxc_sh" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="5$Y73lxc_si" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_sj" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_s9" resolve="ItemA" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_rX" role="4Ohb1">
+        <property role="TrG5h" value="ItemB" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="5$Y73lxc_rY" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="5$Y73lxc_rZ" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_s0" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rT" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_s1" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="5$Y73lxc_s2" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_s3" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_rF" resolve="bericht" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_s9" role="4Ohb1">
+        <property role="TrG5h" value="ItemA" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="5$Y73lxc_sa" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="5$Y73lxc_sb" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_sc" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_sg" resolve="andereContainer" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_sd" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="5$Y73lxc_se" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="8orI$" id="5$Y73lxc_s4" role="8oqU$">
+        <ref role="8ooX9" node="7tTQP8Qx6NU" resolve="item1" />
+        <node concept="8oq99" id="5$Y73lxc_s5" role="8opYO">
+          <node concept="4PMub" id="5$Y73lxc_s6" role="8qBZ1">
+            <ref role="4PMuN" node="5$Y73lxc_rX" resolve="ItemB" />
+          </node>
+          <node concept="4PMub" id="5$Y73lxc_s7" role="3hvmf2">
+            <ref role="4PMuN" node="5$Y73lxc_rO" resolve="bericht" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="5$Y73lxc_sk" role="10_$IM">
+      <property role="TrG5h" value="007" />
+      <node concept="4Oh8J" id="5$Y73lxc_sl" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_su" resolve="bericht" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3mzBic" id="5$Y73lxc_sm" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="5$Y73lxc_sn" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_so" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_sz" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_sp" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qyuak" resolve="aantal items" />
+          <node concept="1EQTEq" id="5$Y73lxc_sq" role="3mzBi6">
+            <property role="3e6Tb2" value="1" />
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_su" role="4Ohaa">
+        <property role="TrG5h" value="bericht" />
+        <ref role="4OhPH" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3_ceKt" id="5$Y73lxc_sv" role="4OhPJ">
+          <ref role="3_ceKs" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="5$Y73lxc_sw" role="3_ceKu">
+            <node concept="4PMub" id="5$Y73lxc_sx" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_sy" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="5$Y73lxc_sy" role="4Ohaa">
+        <property role="TrG5h" value="container" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_sz" role="4Ohb1">
+        <ref role="3teO_M" node="5$Y73lxc_sy" resolve="container" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="5$Y73lxc_sB" role="4Ohb1">
+        <property role="TrG5h" value="NieuwItem" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="5$Y73lxc_sC" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="5$Y73lxc_sD" role="3mzBi6">
+            <node concept="4PMub" id="5$Y73lxc_sE" role="4PMue">
+              <ref role="4PMuN" node="5$Y73lxc_sz" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="5$Y73lxc_sF" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="5$Y73lxc_sG" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="8orI$" id="5$Y73lxc_sI" role="8oqU$">
+        <ref role="8ooX9" node="7tTQP8Qx6NU" resolve="item1" />
+      </node>
+      <node concept="1nZdB4" id="5$Y73lxc_sM" role="lGtFl" />
+    </node>
     <node concept="3WogBB" id="4xKWB0uLY$" role="vfxHU">
       <node concept="17AEQp" id="4xKWB0uLYz" role="3WoufU">
         <ref role="17AE6y" node="7tTQP8Qx73o" resolve="Regels" />
