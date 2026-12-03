@@ -68,15 +68,26 @@
         <reference id="6527873696160724967" name="type" index="4OhPH" />
         <child id="6527873696160724965" name="eigenschappen" index="4OhPJ" />
       </concept>
+      <concept id="2968276045130681631" name="testspraak.structure.Feit" flags="ng" index="8oq99">
+        <child id="6100382106380035967" name="waarde" index="8hCTb" />
+        <child id="2968276045131354263" name="rola" index="8qBZ1" />
+        <child id="2875613340478298330" name="rolb" index="3hvmf2" />
+      </concept>
+      <concept id="2968276045130683634" name="testspraak.structure.FeitenGroep" flags="ng" index="8orI$">
+        <reference id="2968276045130686495" name="rol" index="8ooX9" />
+        <child id="2968276045130690786" name="feiten" index="8opYO" />
+      </concept>
       <concept id="7760345304267117455" name="testspraak.structure.IAbstractTest" flags="ngI" index="10x1HZ">
         <child id="6527873696160724992" name="situatie" index="4Ohaa" />
         <child id="6527873696160725067" name="resultaat" index="4Ohb1" />
+        <child id="2968276045130678770" name="resultaatFeiten" index="8oqU$" />
       </concept>
       <concept id="6363260678693757779" name="testspraak.structure.UitvoerVoorspelling" flags="ng" index="3mzBic">
         <property id="3984684955933690575" name="decimalen" index="V2jGk" />
         <reference id="7760345304268221756" name="eigenschap" index="10Xmnc" />
         <child id="6363260678693757785" name="waarde" index="3mzBi6" />
       </concept>
+      <concept id="1574163149259822287" name="testspraak.structure.VerwachtFoutAttribute" flags="ng" index="1nZdB4" />
       <concept id="8931076255651336840" name="testspraak.structure.TestSet" flags="ng" index="1rXTK1">
         <child id="7037334947758586275" name="teTesten" index="vfxHU" />
         <child id="7760345304265917250" name="testGevallen" index="10_$IM" />
@@ -125,6 +136,9 @@
         <property id="6528193855467705353" name="single" index="u$DAK" />
         <reference id="4170820228911721549" name="objectType" index="1fE_qF" />
       </concept>
+      <concept id="4697074533531324619" name="gegevensspraak.structure.BooleanLiteral" flags="ng" index="2Jx4MH">
+        <property id="4697074533531324626" name="waarde" index="2Jx4MO" />
+      </concept>
       <concept id="8989128614612178023" name="gegevensspraak.structure.Naamwoord" flags="ngI" index="16ZtyY">
         <property id="8989128614612178052" name="isOnzijdig" index="16Ztxt" />
         <property id="8989128614612178055" name="meervoudsvorm" index="16Ztxu" />
@@ -139,6 +153,9 @@
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
+      </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
@@ -375,6 +392,289 @@
           </node>
         </node>
       </node>
+    </node>
+    <node concept="210ffa" id="40t_xnzg8sK" role="10_$IM">
+      <property role="TrG5h" value="002" />
+      <node concept="4Oh8J" id="40t_xnzg8sL" role="4Ohb1">
+        <ref role="3teO_M" node="40t_xnzg8sR" resolve="bericht" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3mzBic" id="40t_xnzg8sM" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="40t_xnzg8sN" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8sO" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8sW" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8sP" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qyuak" resolve="aantal items" />
+          <node concept="1EQTEq" id="40t_xnzg8sQ" role="3mzBi6">
+            <property role="3e6Tb2" value="1" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8t6" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NU" resolve="item1" />
+          <node concept="4PMua" id="40t_xnzg8t5" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8t4" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8sX" resolve="NieuwItem" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="40t_xnzg8sR" role="4Ohaa">
+        <property role="TrG5h" value="bericht" />
+        <ref role="4OhPH" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3_ceKt" id="40t_xnzg8sS" role="4OhPJ">
+          <ref role="3_ceKs" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="40t_xnzg8sT" role="3_ceKu">
+            <node concept="4PMub" id="40t_xnzg8sU" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8sV" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="40t_xnzg8sV" role="4Ohaa">
+        <property role="TrG5h" value="container" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="40t_xnzg8sW" role="4Ohb1">
+        <ref role="3teO_M" node="40t_xnzg8sV" resolve="container" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="40t_xnzg8t9" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="40t_xnzg8t8" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8t7" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8sX" resolve="NieuwItem" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="40t_xnzg8sX" role="4Ohb1">
+        <property role="TrG5h" value="NieuwItem" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="40t_xnzg8sY" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="40t_xnzg8sZ" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8t0" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8sW" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8t1" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="40t_xnzg8t2" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8t3" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8sL" resolve="bericht" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="40t_xnzg8td" role="8oqU$">
+        <ref role="8ooX9" node="7tTQP8Qx6NU" resolve="item1" />
+        <node concept="8oq99" id="40t_xnzg8tc" role="8opYO">
+          <node concept="4PMub" id="40t_xnzg8ta" role="8qBZ1">
+            <ref role="4PMuN" node="40t_xnzg8sX" resolve="NieuwItem" />
+          </node>
+          <node concept="4PMub" id="40t_xnzg8tb" role="3hvmf2">
+            <ref role="4PMuN" node="40t_xnzg8sR" resolve="bericht" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="40t_xnzg8uS" role="10_$IM">
+      <property role="TrG5h" value="003" />
+      <node concept="4Oh8J" id="40t_xnzg8uT" role="4Ohb1">
+        <ref role="3teO_M" node="40t_xnzg8v2" resolve="bericht" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3mzBic" id="40t_xnzg8uU" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="40t_xnzg8uV" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8uW" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8v7" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8uX" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qyuak" resolve="aantal items" />
+          <node concept="1EQTEq" id="40t_xnzg8uY" role="3mzBi6">
+            <property role="3e6Tb2" value="1" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8uZ" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NU" resolve="item1" />
+          <node concept="4PMua" id="40t_xnzg8v0" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8v1" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vb" resolve="NieuwItem" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="40t_xnzg8v2" role="4Ohaa">
+        <property role="TrG5h" value="bericht" />
+        <ref role="4OhPH" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3_ceKt" id="40t_xnzg8v3" role="4OhPJ">
+          <ref role="3_ceKs" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="40t_xnzg8v4" role="3_ceKu">
+            <node concept="4PMub" id="40t_xnzg8v5" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8v6" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="40t_xnzg8v6" role="4Ohaa">
+        <property role="TrG5h" value="container" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="40t_xnzg8v7" role="4Ohb1">
+        <ref role="3teO_M" node="40t_xnzg8v6" resolve="container" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="40t_xnzg8v8" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="40t_xnzg8v9" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8va" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vb" resolve="NieuwItem" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="40t_xnzg8vb" role="4Ohb1">
+        <property role="TrG5h" value="NieuwItem" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="40t_xnzg8vc" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="40t_xnzg8vd" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8ve" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8v7" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8vf" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="40t_xnzg8vg" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8vh" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8uT" resolve="bericht" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="40t_xnzg8vi" role="8oqU$">
+        <ref role="8ooX9" node="7tTQP8Qx6NU" resolve="item1" />
+        <node concept="8oq99" id="40t_xnzg8vj" role="8opYO">
+          <node concept="4PMub" id="40t_xnzg8vk" role="8qBZ1">
+            <ref role="4PMuN" node="40t_xnzg8vb" resolve="NieuwItem" />
+          </node>
+          <node concept="4PMub" id="40t_xnzg8vl" role="3hvmf2">
+            <ref role="4PMuN" node="40t_xnzg8v2" resolve="bericht" />
+          </node>
+          <node concept="2Jx4MH" id="40t_xnzg8vm" role="8hCTb">
+            <property role="2Jx4MO" value="false" />
+          </node>
+        </node>
+      </node>
+      <node concept="1nZdB4" id="40t_xnzg8vn" role="lGtFl" />
+    </node>
+    <node concept="210ffa" id="40t_xnzg8vo" role="10_$IM">
+      <property role="TrG5h" value="004" />
+      <node concept="4Oh8J" id="40t_xnzg8vp" role="4Ohb1">
+        <ref role="3teO_M" node="40t_xnzg8vy" resolve="bericht" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3mzBic" id="40t_xnzg8vq" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="40t_xnzg8vr" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8vs" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vB" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8vt" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qyuak" resolve="aantal items" />
+          <node concept="1EQTEq" id="40t_xnzg8vu" role="3mzBi6">
+            <property role="3e6Tb2" value="1" />
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8vv" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NU" resolve="item1" />
+          <node concept="4PMua" id="40t_xnzg8vw" role="3mzBi6" />
+        </node>
+      </node>
+      <node concept="4OhPC" id="40t_xnzg8vy" role="4Ohaa">
+        <property role="TrG5h" value="bericht" />
+        <ref role="4OhPH" node="7tTQP8Qx6MD" resolve="Bericht" />
+        <node concept="3_ceKt" id="40t_xnzg8vz" role="4OhPJ">
+          <ref role="3_ceKs" node="7tTQP8Qx8VF" resolve="container2" />
+          <node concept="4PMua" id="40t_xnzg8v$" role="3_ceKu">
+            <node concept="4PMub" id="40t_xnzg8v_" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vA" resolve="container" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="40t_xnzg8vA" role="4Ohaa">
+        <property role="TrG5h" value="container" />
+        <ref role="4OhPH" node="7tTQP8Qx6MY" resolve="Container" />
+      </node>
+      <node concept="4Oh8J" id="40t_xnzg8vB" role="4Ohb1">
+        <ref role="3teO_M" node="40t_xnzg8vA" resolve="container" />
+        <ref role="4Oh8G" node="7tTQP8Qx6MY" resolve="Container" />
+        <node concept="3mzBic" id="40t_xnzg8vC" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Pi" resolve="item3" />
+          <node concept="4PMua" id="40t_xnzg8vD" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8vE" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vF" resolve="NieuwItem" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="40t_xnzg8vF" role="4Ohb1">
+        <property role="TrG5h" value="NieuwItem" />
+        <ref role="4Oh8G" node="7tTQP8Qx6Np" resolve="Item" />
+        <node concept="3mzBic" id="40t_xnzg8vG" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6Ph" resolve="container3" />
+          <node concept="4PMua" id="40t_xnzg8vH" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8vI" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vB" resolve="container" />
+            </node>
+          </node>
+        </node>
+        <node concept="3mzBic" id="40t_xnzg8vJ" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="7tTQP8Qx6NT" resolve="bericht1" />
+          <node concept="4PMua" id="40t_xnzg8vK" role="3mzBi6">
+            <node concept="4PMub" id="40t_xnzg8vL" role="4PMue">
+              <ref role="4PMuN" node="40t_xnzg8vp" resolve="bericht" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="40t_xnzg8vM" role="8oqU$">
+        <ref role="8ooX9" node="7tTQP8Qx6NU" resolve="item1" />
+        <node concept="8oq99" id="40t_xnzg8vN" role="8opYO">
+          <node concept="4PMub" id="40t_xnzg8vO" role="8qBZ1">
+            <ref role="4PMuN" node="40t_xnzg8vF" resolve="NieuwItem" />
+          </node>
+          <node concept="4PMub" id="40t_xnzg8vP" role="3hvmf2">
+            <ref role="4PMuN" node="40t_xnzg8vy" resolve="bericht" />
+          </node>
+        </node>
+      </node>
+      <node concept="1nZdB4" id="40t_xnzg8vQ" role="lGtFl" />
     </node>
     <node concept="3WogBB" id="4xKWB0uLY$" role="vfxHU">
       <node concept="17AEQp" id="4xKWB0uLYz" role="3WoufU">

@@ -120,6 +120,7 @@
         <reference id="7760345304268221756" name="eigenschap" index="10Xmnc" />
         <child id="6363260678693757785" name="waarde" index="3mzBi6" />
       </concept>
+      <concept id="1574163149259822287" name="testspraak.structure.VerwachtFoutAttribute" flags="ng" index="1nZdB4" />
       <concept id="8931076255651336840" name="testspraak.structure.TestSet" flags="ng" index="1rXTK1">
         <child id="7037334947758586275" name="teTesten" index="vfxHU" />
         <child id="7760345304265917250" name="testGevallen" index="10_$IM" />
@@ -200,6 +201,9 @@
       </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
+      <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
+        <child id="5169995583184591170" name="smodelAttribute" index="lGtFl" />
+      </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
       </concept>
@@ -1455,6 +1459,635 @@
           </node>
         </node>
       </node>
+    </node>
+    <node concept="210ffa" id="6obcr_bIuMg" role="10_$IM">
+      <property role="TrG5h" value="004" />
+      <node concept="8orI$" id="6obcr_bIuMh" role="8ovUL">
+        <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
+        <node concept="8oq99" id="6obcr_bIuMi" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuMj" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuMS" resolve="Zoon1" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuMk" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuMy" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuMl" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuMm" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuMn" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuMo" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuMp" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8oq99" id="6obcr_bIuMq" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuMr" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuMT" resolve="Dochter1" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuMs" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuMy" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuMt" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuMu" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuMv" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuMw" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuMx" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="6obcr_bIuMy" role="4Ohaa">
+        <property role="TrG5h" value="Moeder1" />
+        <ref role="4OhPH" node="jLMINubk2f" resolve="ouder" />
+        <node concept="3_ceKt" id="6obcr_bIuMz" role="4OhPJ">
+          <ref role="3_ceKs" node="2RXjuSdB$BU" resolve="standaardZakgeld" />
+          <node concept="iJZ9l" id="6obcr_bIuM$" role="3_ceKu">
+            <node concept="3eh0X$" id="6obcr_bIuM_" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuMA" role="3eh0Lf">
+                <property role="3e6Tb2" value="00,00" />
+                <node concept="PwxsY" id="6obcr_bIuMB" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuMC" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuMD" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuME" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuMF" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuMG" role="3eh0Lf">
+                <property role="3e6Tb2" value="20,00" />
+                <node concept="PwxsY" id="6obcr_bIuMH" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuMI" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuMJ" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuMK" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuML" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuMM" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuMN" role="3eh0Lf">
+                <property role="3e6Tb2" value="30,00" />
+                <node concept="PwxsY" id="6obcr_bIuMO" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuMP" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuMQ" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuMR" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="6obcr_bIuMS" role="4Ohaa">
+        <property role="TrG5h" value="Zoon1" />
+        <ref role="4OhPH" node="jLMINubk2h" resolve="kind" />
+      </node>
+      <node concept="4OhPC" id="6obcr_bIuMT" role="4Ohaa">
+        <property role="TrG5h" value="Dochter1" />
+        <ref role="4OhPH" node="jLMINubk2h" resolve="kind" />
+      </node>
+      <node concept="4Oh8J" id="6obcr_bIuMU" role="4Ohb1">
+        <property role="TrG5h" value="KindMetId" />
+        <ref role="4Oh8G" node="jLMINubk2h" resolve="kind" />
+        <node concept="3mzBic" id="6obcr_bIuMV" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="2RXjuSdB$z0" resolve="zakgeld" />
+          <node concept="iJZ9l" id="6obcr_bIuMW" role="3mzBi6">
+            <node concept="3eh0X$" id="6obcr_bIuMX" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuMY" role="3eh0Lf">
+                <property role="3e6Tb2" value="20,00" />
+                <node concept="PwxsY" id="6obcr_bIuMZ" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuN0" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuN1" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuN2" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuN3" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="6obcr_bIuN4" role="4Ohb1">
+        <ref role="4Oh8G" node="jLMINubk2h" resolve="kind" />
+        <ref role="3teO_M" node="6obcr_bIuMS" resolve="Zoon1" />
+        <node concept="3mzBic" id="6obcr_bIuN5" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="2RXjuSdB$z0" resolve="zakgeld" />
+          <node concept="iJZ9l" id="6obcr_bIuN6" role="3mzBi6">
+            <node concept="3eh0X$" id="6obcr_bIuN7" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuN8" role="3eh0Lf">
+                <property role="3e6Tb2" value="20,00" />
+                <node concept="PwxsY" id="6obcr_bIuN9" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuNa" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuNb" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNc" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNd" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuNe" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuNf" role="3eh0Lf">
+                <property role="3e6Tb2" value="30,00" />
+                <node concept="PwxsY" id="6obcr_bIuNg" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuNh" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuNi" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNj" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNk" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="6obcr_bIuNl" role="8oqU$">
+        <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
+        <node concept="8oq99" id="6obcr_bIuNm" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuNn" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuN4" resolve="Zoon1" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuNo" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuMy" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuNp" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuNq" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNr" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuNs" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2010" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNt" role="3haOjf">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuNu" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNv" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNw" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2021" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNx" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2030" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8oq99" id="6obcr_bIuNy" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuNz" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuMU" resolve="KindMetId" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuN$" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuMy" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuN_" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuNA" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNB" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuNC" role="3haOjf">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuND" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNE" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNF" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNG" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuNH" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNI" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuNJ" role="3haOjb">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="210ffa" id="6obcr_bIuNK" role="10_$IM">
+      <property role="TrG5h" value="005" />
+      <node concept="8orI$" id="6obcr_bIuNL" role="8ovUL">
+        <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
+        <node concept="8oq99" id="6obcr_bIuNM" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuNN" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuOo" resolve="Zoon1" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuNO" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuO2" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuNP" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuNQ" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNR" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNS" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuNT" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8oq99" id="6obcr_bIuNU" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuNV" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuOp" resolve="Dochter1" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuNW" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuO2" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuNX" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuNY" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuNZ" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuO0" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuO1" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="6obcr_bIuO2" role="4Ohaa">
+        <property role="TrG5h" value="Moeder1" />
+        <ref role="4OhPH" node="jLMINubk2f" resolve="ouder" />
+        <node concept="3_ceKt" id="6obcr_bIuO3" role="4OhPJ">
+          <ref role="3_ceKs" node="2RXjuSdB$BU" resolve="standaardZakgeld" />
+          <node concept="iJZ9l" id="6obcr_bIuO4" role="3_ceKu">
+            <node concept="3eh0X$" id="6obcr_bIuO5" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuO6" role="3eh0Lf">
+                <property role="3e6Tb2" value="00,00" />
+                <node concept="PwxsY" id="6obcr_bIuO7" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuO8" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuO9" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOa" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuOb" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuOc" role="3eh0Lf">
+                <property role="3e6Tb2" value="20,00" />
+                <node concept="PwxsY" id="6obcr_bIuOd" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuOe" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuOf" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOg" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOh" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuOi" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuOj" role="3eh0Lf">
+                <property role="3e6Tb2" value="30,00" />
+                <node concept="PwxsY" id="6obcr_bIuOk" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuOl" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuOm" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOn" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4OhPC" id="6obcr_bIuOo" role="4Ohaa">
+        <property role="TrG5h" value="Zoon1" />
+        <ref role="4OhPH" node="jLMINubk2h" resolve="kind" />
+      </node>
+      <node concept="4OhPC" id="6obcr_bIuOp" role="4Ohaa">
+        <property role="TrG5h" value="Dochter1" />
+        <ref role="4OhPH" node="jLMINubk2h" resolve="kind" />
+      </node>
+      <node concept="4Oh8J" id="6obcr_bIuOq" role="4Ohb1">
+        <property role="TrG5h" value="KindMetId" />
+        <ref role="4Oh8G" node="jLMINubk2h" resolve="kind" />
+        <node concept="3mzBic" id="6obcr_bIuOr" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="2RXjuSdB$z0" resolve="zakgeld" />
+          <node concept="iJZ9l" id="6obcr_bIuOs" role="3mzBi6">
+            <node concept="3eh0X$" id="6obcr_bIuOt" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuOu" role="3eh0Lf">
+                <property role="3e6Tb2" value="20,00" />
+                <node concept="PwxsY" id="6obcr_bIuOv" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuOw" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuOx" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOy" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOz" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="4Oh8J" id="6obcr_bIuO$" role="4Ohb1">
+        <ref role="4Oh8G" node="jLMINubk2h" resolve="kind" />
+        <ref role="3teO_M" node="6obcr_bIuOo" resolve="Zoon1" />
+        <node concept="3mzBic" id="6obcr_bIuO_" role="4Ohbj">
+          <property role="V2jGk" value="-1" />
+          <ref role="10Xmnc" node="2RXjuSdB$z0" resolve="zakgeld" />
+          <node concept="iJZ9l" id="6obcr_bIuOA" role="3mzBi6">
+            <node concept="3eh0X$" id="6obcr_bIuOB" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuOC" role="3eh0Lf">
+                <property role="3e6Tb2" value="20,00" />
+                <node concept="PwxsY" id="6obcr_bIuOD" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuOE" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuOF" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOG" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOH" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuOI" role="3eh0KJ">
+              <node concept="1EQTEq" id="6obcr_bIuOJ" role="3eh0Lf">
+                <property role="3e6Tb2" value="30,00" />
+                <node concept="PwxsY" id="6obcr_bIuOK" role="1jdwn1">
+                  <node concept="Pwxi7" id="6obcr_bIuOL" role="Pwxi2">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="9nho:2MDo2IIKAjb" resolve="euro" />
+                  </node>
+                  <node concept="Pwxi7" id="6obcr_bIuOM" role="PICIJ">
+                    <property role="Pwxi6" value="1" />
+                    <ref role="Pwxi0" to="ykqi:7QIQ0QW9Xxr" resolve="maand" />
+                  </node>
+                </node>
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuON" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="2" />
+                <property role="2ljiaO" value="2025" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOO" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="8orI$" id="6obcr_bIuOP" role="8oqU$">
+        <ref role="8ooX9" node="jLMINubk2$" resolve="kind" />
+        <node concept="8oq99" id="6obcr_bIuOQ" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuOR" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuO$" resolve="Zoon1" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuOS" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuO2" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuOT" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuOU" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuOV" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuOW" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2010" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuOX" role="3haOjf">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2020" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuOY" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuOZ" role="3eh0Lf">
+                <property role="2Jx4MO" value="true" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuP0" role="3haOjb">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2021" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuP1" role="3haOjf">
+                <property role="2ljiaM" value="1" />
+                <property role="2ljiaN" value="1" />
+                <property role="2ljiaO" value="2030" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="8oq99" id="6obcr_bIuP2" role="8opYO">
+          <node concept="4PMub" id="6obcr_bIuP3" role="8qBZ1">
+            <ref role="4PMuN" node="6obcr_bIuOq" resolve="KindMetId" />
+          </node>
+          <node concept="4PMub" id="6obcr_bIuP4" role="3hvmf2">
+            <ref role="4PMuN" node="6obcr_bIuO2" resolve="Moeder1" />
+          </node>
+          <node concept="iJZ9l" id="6obcr_bIuP5" role="8hCTb">
+            <node concept="3eh0X$" id="6obcr_bIuP6" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuP7" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuP8" role="3haOjf">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuP9" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuPa" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuPb" role="3haOjb">
+                <property role="2ljiaM" value="15" />
+                <property role="2ljiaN" value="5" />
+                <property role="2ljiaO" value="2023" />
+              </node>
+              <node concept="2ljiaL" id="6obcr_bIuPc" role="3haOjf">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+            <node concept="3eh0X$" id="6obcr_bIuPd" role="3eh0KJ">
+              <node concept="2Jx4MH" id="6obcr_bIuPe" role="3eh0Lf" />
+              <node concept="2ljiaL" id="6obcr_bIuPf" role="3haOjb">
+                <property role="2ljiaM" value="18" />
+                <property role="2ljiaN" value="10" />
+                <property role="2ljiaO" value="2038" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1nZdB4" id="6obcr_bIuPg" role="lGtFl" />
     </node>
     <node concept="2ljwA5" id="jLMINubk41" role="3Na4y7">
       <node concept="2ljiaL" id="jLMINubk49" role="2ljwA6">
